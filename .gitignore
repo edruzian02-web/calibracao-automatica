@@ -1,0 +1,13 @@
+# Ignorar pastas de ambiente virtual (se algum dia você usar)
+venv/
+.env
+
+# Ignorar o executável do HydroBID e suas dependências pesadas (se estiverem na mesma pasta)
+*.jar
+
+# Ignorar arquivos gerados pela calibração (logs e backups locais)
+calibracao_automatica_resultados.csv
+settings_backup.txt
+
+# Ignorar a pasta de saída (Output) do HydroBID para não pesar o GitHub
+Out/
